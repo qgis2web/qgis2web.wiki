@@ -1,1 +1,1 @@
-to do
+Layers labelled in QGIS will be labelled in your webmap. **Expressions in labels are not supported**.
