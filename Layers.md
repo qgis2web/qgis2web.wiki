@@ -1,1 +1,1 @@
-to do
+Give your layers human-friendly names in the `Layers Panel`
