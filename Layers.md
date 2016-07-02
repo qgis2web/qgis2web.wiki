@@ -1,2 +1,14 @@
 - Give your layers human-friendly names in the `Layers Panel`
 - Set your layers' scale-dependent visibility, if required
+
+### Layer options
+<dl>
+    <dt>Popup fields</dt>
+        <dd>Specify how each field will be labelled in popups</dd> 
+    <dt>Visible</dt>
+        <dd>Select whether the layer will be visible on map load. This only determines visibility - the layer will be loaded regardless of this setting</dd> 
+    <dt>Encode to JSON</dt>
+        <dd>If unchecked, WFS layers will remain remote WFS layers in the webmap. If checked, the layer will be written to a local GeoJSON file</dd>
+    <dt>Cluster</dt>
+        <dd>Cluster point features</dd>
+</dl>
