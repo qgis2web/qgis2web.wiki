@@ -1,1 +1,1 @@
-to do
+Set your project title, and background and highlight colours in `Project > Project Properties...`
