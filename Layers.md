@@ -1,1 +1,2 @@
-Give your layers human-friendly names in the `Layers Panel`
+- Give your layers human-friendly names in the `Layers Panel`
+- Set your layers' scale-dependent visibility, if required
