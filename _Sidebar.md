@@ -1,0 +1,1 @@
+![qgis2web](https://github.com/tomchadwin/qgis2web/blob/master/icons/qgis2web.svg)
