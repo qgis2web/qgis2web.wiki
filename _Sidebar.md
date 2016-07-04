@@ -1,1 +1,1 @@
-![qgis2web](https://rawgithub.com/tomchadwin/qgis2web/master/icons/qgis2web.svg)
+<img src="https://rawgithub.com/tomchadwin/qgis2web/master/icons/qgis2web.svg" alt="qgis2web" style="text-align: center;" />
