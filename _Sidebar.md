@@ -1,5 +1,5 @@
 ![qgis2web](https://rawgithub.com/tomchadwin/qgis2web/master/icons/qgis2web.svg)
-## [qgis2web wiki](/tomchadwin/qgis2web/wiki/qgis2web)
+## [qgis2web wiki](/tomchadwin/qgis2web/wiki/Home)
 [Installation](installation)  
 [Project settings](project-settings)  
 [Layers](layers)  
