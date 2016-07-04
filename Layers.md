@@ -1,9 +1,10 @@
-Give your layers human-friendly names in the `Layer properties > General`
+Give your layers human-friendly names in the `Layer properties > General`:
 
 [[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/layertitle.png|alt=Set layer title]]
 
+Set your layers' scale-dependent visibility, if required:
 
-- Set your layers' scale-dependent visibility, if required
+[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/scaledependent.png|alt=Set scale-dependent visibility]]
 
 ### Layer options
 <dl>
