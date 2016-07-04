@@ -4,7 +4,7 @@
 [Project settings](project-settings)  
 [Layers](layers)  
 [Styles](styles)  
-[Fields, attributes, and popups](fields,-attributes,-and-popups]  
+[Fields, attributes, and popups](fields,-attributes,-and-popups)  
 [Labels](labels)  
 [Project settings](project-settings)  
 [Basemaps](basemaps)  
