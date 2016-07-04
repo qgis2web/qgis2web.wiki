@@ -1,4 +1,3 @@
 qgis2web creates OpenLayers 3 and Leaflet webmaps from your QGIS projects.
 
-[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/home.png|alt=qgis2web interface]]  
-The qgis2web interface
+[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/home.png|alt=qgis2web interface]]
