@@ -1,1 +1,1 @@
-<img src="https://rawgithub.com/tomchadwin/qgis2web/master/icons/qgis2web.svg" alt="qgis2web" style="text-align: center;" />
+<img src="https://rawgithub.com/tomchadwin/qgis2web/master/icons/qgis2web.svg" alt="qgis2web" style="margin-left: auto; margin-right: auto;" />
