@@ -1,8 +1,6 @@
 If required, choose a basemap from the list below the preview pane, and click `Update preview`.
 
-[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/basemaps.png|alt=Select basemaps]]  
-Select basemaps
-
+[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/basemaps.png|alt=Select basemaps]]
 
 CTRL/CMD-click for multiple basemaps or to deselect a basemap.
 
