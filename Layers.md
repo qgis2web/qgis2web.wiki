@@ -1,4 +1,4 @@
-Give your layers human-friendly names in the `Layer properties > General`:
+Give your layers human-friendly names in `Layer properties > General`:
 
 [[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/layertitle.png|alt=Set layer title]]
 
