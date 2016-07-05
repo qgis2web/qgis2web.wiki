@@ -13,7 +13,11 @@ Set your layers' scale-dependent visibility, if required:
 ### Layer options
 <dl>
     <dt>Popup fields</dt>
-        <dd>Specify how each field will be labelled in popups</dd> 
+        <dd>Specify how each field will be labelled in popups
+        - no label  
+        only the feature attribute value appears in the popup
+        - inline label
+        - header label</dd> 
     <dt>Visible</dt>
         <dd>Select whether the layer will be visible on map load. This only determines visibility - the layer will be loaded regardless of this setting:
 [[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/layertitle.png|alt=Set layer title]]</dd> 
