@@ -1,0 +1,1 @@
+Screenshots produced with [Greenshot](http://getgreenshot.org/)
