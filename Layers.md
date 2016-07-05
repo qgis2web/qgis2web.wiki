@@ -17,6 +17,8 @@ Specify how each field will be labelled in popups
 - *no label*  
 only the feature attribute value appears in the popup
 - inline label
+[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/inlinelabel.png|alt=Inline labels]]
+
 - header label
 
 #### Visible
