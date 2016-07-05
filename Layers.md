@@ -14,7 +14,7 @@ Set your layers' scale-dependent visibility, if required:
 
 #### Popup fields
 Specify how each field will be labelled in popups
-- no label  
+- *no label*  
 only the feature attribute value appears in the popup
 - inline label
 - header label
