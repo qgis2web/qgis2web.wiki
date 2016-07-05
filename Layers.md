@@ -15,7 +15,8 @@ Set your layers' scale-dependent visibility, if required:
 #### Popup fields
 Specify how each field will be labelled in popups
 - *no label*  
-only the feature attribute value appears in the popup
+[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/nolabel.png|alt=No labels]]
+
 - inline label  
 [[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/inlinelabel.png|alt=Inline labels]]
 
