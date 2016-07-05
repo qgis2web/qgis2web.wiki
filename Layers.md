@@ -19,7 +19,9 @@ only the feature attribute value appears in the popup
 - inline label  
 [[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/inlinelabel.png|alt=Inline labels]]
 
-- header label
+- header label  
+[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/headerlabel.png|alt=Header labels]]
+
 
 #### Visible
 Select whether the layer will be visible on map load. This only determines visibility - the layer will be loaded regardless of this setting:
