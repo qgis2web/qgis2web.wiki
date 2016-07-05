@@ -1,12 +1,12 @@
 The following renderers are supported:
 
-### Single symbol
+#### Single symbol
 
 
-### Categorized
+#### Categorized
+[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/categorized.png|alt=Categorized symbol renderer]]
+
+#### Graduated
 
 
-### Graduated
-
-
-### 2.5D
+#### 2.5D
