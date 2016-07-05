@@ -12,6 +12,6 @@ The following renderers are supported:
 #### 2.5D
 [[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/25d.png|alt=2.5D symbol renderer]]
 
-More complex 2.5D styles are also possible, such categorized:
+More complex 2.5D styles are also possible, such as categorized:
 
 [[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/25dcategorized.png|alt=2.5D categorized symbol renderer]]
