@@ -2,6 +2,10 @@ Give your layers human-friendly names in `Layer properties > General`:
 
 [[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/layertitle.png|alt=Set layer title]]
 
+These will appear in your map's `Layer list`:
+
+[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/layertitleexport.png|alt=Layer title in layers list]]
+
 Set your layers' scale-dependent visibility, if required:
 
 [[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/scaledependent.png|alt=Set scale-dependent visibility]]
