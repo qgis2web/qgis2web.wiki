@@ -1,6 +1,7 @@
 <a href="Home">![qgis2web](https://rawgithub.com/tomchadwin/qgis2web/master/icons/qgis2web.svg)</a>
 ## [qgis2web wiki](/tomchadwin/qgis2web/wiki/Home)
 [Installation](installation)  
+[Usage](usage)  
 [Project settings](project-settings)  
 [Layers](layers)  
 [Styles](styles)  
