@@ -1,1 +1,1 @@
-Screenshots produced with [Greenshot](http://getgreenshot.org/)
+2.5D building heights derived from data &copy; Environment Agency copyright and/or database right 2015. All rights reserved. Screenshots produced with [Greenshot](http://getgreenshot.org/)
