@@ -15,3 +15,4 @@ Layers labelled in QGIS will be labelled in your webmap. The following formattin
 - Expressions in labels are not supported
 - Buffers are only exported in OpenLayers 3
 - Backgrounds and borders are only exported in Leaflet
+- The export only specifies which font a label uses - it does not export the font itself
