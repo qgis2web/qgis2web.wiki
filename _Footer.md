@@ -1,1 +1,1 @@
-2.5D building heights derived from data &copy; Environment Agency copyright and/or database right 2015. All rights reserved. Screenshots produced with [Greenshot](http://getgreenshot.org/)
+Alaska vector data derived from [VMap0](http://earth-info.nga.mil/publications/vmap0.html) by [GIS-Lab](http://gis-lab.info/qa/vmap0-eng.html). United Kingdom 2.5D building heights derived from data &copy; Environment Agency copyright and/or database right 2015. All rights reserved. Screenshots produced with [Greenshot](http://getgreenshot.org/)
