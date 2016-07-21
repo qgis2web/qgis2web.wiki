@@ -8,7 +8,8 @@
     <dt>Add scale bar</dt>
         <dd>Include dynamic scale bar</dd>
     <dt>Geolocate user</dt>
-        <dd>Show user's location on map</dd>
+        <dd>Show user's location on map<br />
+        **Note** Chrome now blocks geolocation unless your map is hosted securely (HTTPS)</dd>
     <dt>Highlight on hover</dt>
         <dd>Highlight features on mouseover</dd>
     <dt>Match project CRS</dt>
