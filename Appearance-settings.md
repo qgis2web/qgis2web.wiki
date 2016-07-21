@@ -9,7 +9,7 @@
         <dd>Include dynamic scale bar</dd>
     <dt>Geolocate user</dt>
         <dd>Show user's location on map<br />
-        <strong>Note</strong> Chrome now blocks geolocation unless your map is hosted securely (HTTPS)</dd>
+        <strong>Note:</strong> Chrome now blocks geolocation unless your map is hosted securely (HTTPS)</dd>
     <dt>Highlight on hover</dt>
         <dd>Highlight features on mouseover</dd>
     <dt>Match project CRS</dt>
