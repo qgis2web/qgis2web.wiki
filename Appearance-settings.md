@@ -5,8 +5,6 @@
         <dd>Include list of layers (with legend icons, where possible)</dd>
     <dt>Add measure tool</dt>
         <dd>Include interactive measuring widget - choose metric or imperial units</dd>
-    <dt>Add scale bar</dt>
-        <dd>Include dynamic scale bar</dd>
     <dt>Geolocate user</dt>
         <dd>Show user's location on map<br />
         <strong>Note:</strong> Chrome now blocks geolocation unless your map is hosted securely (HTTPS)</dd>
