@@ -3,15 +3,17 @@
         <dd>Add field to allow searching for locations (geocode)</dd>
     <dt>Add layers list</dt>
         <dd>Include list of layers (with legend icons, where possible)</dd>
-    <dt>Add measure tool</dt>
-        <dd>Include interactive measuring widget - choose metric or imperial units</dd>
     <dt>Geolocate user</dt>
         <dd>Show user's location on map<br />
         <strong>Note:</strong> Chrome now blocks geolocation unless your map is hosted securely (HTTPS)</dd>
     <dt>Highlight on hover</dt>
         <dd>Highlight features on mouseover</dd>
+    <dt>Layer search</dt>
+        <dd>Add option to search for values in layer field values</dd>
     <dt>Match project CRS</dt>
         <dd>Create webmap in same projection as QGIS project, otherwise the webmap is projected in EPSG:3857</dd>
+    <dt>Add measure tool</dt>
+        <dd>Include interactive measuring widget - choose metric or imperial units</dd>
     <dt>Show popups on hover</dt>
         <dd>Show popups when mouse hovers over features</dd>
     <dt>Template</dt>
