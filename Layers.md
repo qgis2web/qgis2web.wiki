@@ -27,7 +27,7 @@ Specify how each field will be labelled in popups
 #### Visible
 Select whether the layer will be visible on map load. This only determines visibility - the layer will be loaded regardless of this setting:
 
-[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/layertitle.png|alt=Set layer title]]</dd> 
+[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/visible.png|alt=Set layer title]]</dd> 
 
 #### Encode to JSON
 
