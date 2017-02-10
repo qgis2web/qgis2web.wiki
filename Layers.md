@@ -14,15 +14,10 @@ Set your layers' scale-dependent visibility, if required:
 
 #### Popup fields
 Specify how each field will be labelled in popups
-- no label  
-[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/nolabel.png|alt=No labels]]
-
-- inline label  
-[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/inlinelabel.png|alt=Inline labels]]
-
-- header label  
-[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/headerlabel.png|alt=Header labels]]
-
+  
+[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/nolabel.png|alt=No labels]] | [[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/inlinelabel.png|alt=Inline labels]] | [[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/headerlabel.png|alt=Header labels]]
+------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------
+no label | inline label | header label
 
 #### Visible
 Select whether the layer will be visible on map load. This only determines visibility - the layer will be loaded regardless of this setting:
