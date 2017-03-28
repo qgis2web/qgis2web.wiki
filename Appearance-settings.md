@@ -18,4 +18,6 @@
         <dd>Show popups when mouse hovers over features</dd>
     <dt>Template</dt>
         <dd>Select HTML template for webmap - add your own templates to the `/qgis2web/templates` directory in your `.qgis2` folder</dd>
+    <dt>Scale Bar</dt>
+        <dd>If you would like to add a scale bar to your web map make sure you have it turned on in your Qgis project (Qgis View Menu -> Decorations -> Scale Bar)</dd>
 </dl>
