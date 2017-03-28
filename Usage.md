@@ -7,3 +7,5 @@ When you switch output format, by changing selection between `OpenLayers 3` and 
 qgis2web saves as many settings as it can to your project file. Make sure you save your project after using the plugin so that you retain your settings.
 
 <a id="1"></a>* You can disable the initial automatic preview on the `Settings` tab
+
+<a id="1"></a>** The preview windows will automatically be disabled if you have a layer with more than 1000 features
