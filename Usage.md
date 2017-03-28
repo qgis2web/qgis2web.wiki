@@ -8,4 +8,4 @@ qgis2web saves as many settings as it can to your project file. Make sure you sa
 
 <a id="1"></a>* You can disable the initial automatic preview on the `Settings` tab
 
-<a id="1"></a>** The preview windows will automatically be disabled if you have a layer with more than 1000 features
+<a id="1"></a>** The preview window will automatically be disabled if you have a layer with more than 1000 features
