@@ -11,4 +11,4 @@
 [Data export settings](data-export-settings)  
 [Scale and zoom settings](scale-and-zoom-settings)  
 [Appearance settings](appearance-settings)  
-[OpenLayers 3 and Leaflet](openlayers-3-and-leaflet)  
+[OpenLayers and Leaflet](openlayers-and-leaflet)  
