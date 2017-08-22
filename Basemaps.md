@@ -5,5 +5,5 @@ If required, choose a basemap from the list below the preview pane, and click `U
 CTRL/CMD-click for multiple basemaps or to deselect a basemap.
 
 ### Notes
-- If you select multiple basemaps, you will only be able to switch between them is you also add a layers list to your map
+- If you select multiple basemaps, you will only be able to switch between them if you also add a layers list to your map
 - Basemaps are normally available on in EPSG:3857
