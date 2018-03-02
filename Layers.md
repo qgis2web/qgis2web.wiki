@@ -16,7 +16,7 @@ Set your layers' scale-dependent visibility, if required:
 Specify how each field will be labelled in popups
   
 | ![no label](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/nolabel.png) | ![inline label](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/inlinelabel.png) | ![header label](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/headerlabel.png) |
-|---------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
+|:---------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------:|
 | no label                                                                        | inline label                                                                        | header label                                                                        |
 
 #### Visible
@@ -31,4 +31,5 @@ If unchecked, WFS layers will remain remote WFS layers in the webmap. If checked
 #### Cluster
 
 Cluster point features:
+
 [[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/cluster.png|alt=Cluster point features]]
