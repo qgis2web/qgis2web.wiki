@@ -4,12 +4,12 @@ In QGIS, open `Project > Project Properties... > General`. The following setting
 - `Selection color`
 - `Background color`
 
-[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/project.png|alt=Project properties]]
+![Project Properties](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/project.png)
 
 `Project title` is set as the `<title>` of the exported webpage. In Leaflet maps, the title is also overlaid on the map:
 
-[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/projecttitle.png|alt=Project title in Leaflet]]
+![Project title in Leaflet](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/projecttitle.png)
 
 `Selection color` is used as the highlight colour if `Highlight on hover` is checked:
 
-[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/highlight.png|alt=Highlight on hover]]
+![Highlight on hover](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/highlight.png)
