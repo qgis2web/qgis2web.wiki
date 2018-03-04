@@ -1,28 +1,30 @@
 Give your layers human-friendly names in `Layer properties > General`:
 
-[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/layertitle.png|alt=Set layer title]]
+![Set layer title](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/layertitle.png?raw=true)
 
 These will appear in your map's `Layer list`:
 
-[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/layertitleexport.png|alt=Layer title in layers list]]
+![Layer title in layers list](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/layertitleexport.png?raw=true)
 
 Set your layers' scale-dependent visibility, if required:
 
-[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/scaledependent.png|alt=Set scale-dependent visibility]]
+![Set scale-dependent visibility](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/scaledependent.png?raw=true)
 
 ### Layer options
 
 #### Popup fields
-Specify how each field will be labelled in popups
+
+Specify how each field will be labeled in pop-ups
   
-| ![no label](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/nolabel.png) | ![inline label](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/inlinelabel.png) | ![header label](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/headerlabel.png) |
+| ![no label](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/nolabel.png?raw=true) | ![inline label](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/inlinelabel.png?raw=true) | ![header label](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/headerlabel.png?raw=true) |
 |:---------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------:|
 | no label                                                                        | inline label                                                                        | header label                                                                        |
 
 #### Visible
+
 Select whether the layer will be visible on map load. This only determines visibility - the layer will be loaded regardless of this setting:
 
-[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/visible.png|alt=Set layer title]]</dd> 
+![Set layer title](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/visible.png?raw=true)
 
 #### Encode to JSON
 
@@ -32,4 +34,4 @@ If unchecked, WFS layers will remain remote WFS layers in the webmap. If checked
 
 Cluster point features:
 
-[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/cluster.png|alt=Cluster point features]]
+![Cluster point features](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/cluster.png?raw=true)
