@@ -9,7 +9,7 @@ Layers labelled in QGIS will be labelled in your webmap. The following formattin
 - borders
 - buffer
 
-[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/labels.png|alt=Labelled features]]
+![Labeled Features](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/labels.png?raw=true)
 
 #### Note
 - Buffers are only exported in OpenLayers 3
