@@ -1,17 +1,21 @@
 The following renderers are supported:
 
 #### Single symbol
-[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/single.png|alt=Single symbol renderer]]
+
+![Single Symbol Renderer](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/single.png?raw=true)
 
 #### Categorized
-[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/categorized.png|alt=Categorized symbol renderer]]
+
+![Categorized Symbol Renderer](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/categorized.png?raw=true)
 
 #### Graduated
-[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/graduated.png|alt=Graduated symbol renderer]]
+
+![Graduated Symbol Renderer](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/graduated.png?raw=true)
 
 #### 2.5D
-[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/25d.png|alt=2.5D symbol renderer]]
+
+![2.5D Symbol Renderer](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/25d.png?raw=true)
 
 More complex 2.5D styles are also possible, such as categorized:
 
-[[https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/25dcategorized.png|alt=2.5D categorized symbol renderer]]
+![2.5D Categorized Symbol Renderer](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/25dcategorized.png?raw=true)
