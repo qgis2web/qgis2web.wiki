@@ -17,5 +17,7 @@
     <dt>Show popups on hover</dt>
         <dd>Show popups when mouse hovers over features</dd>
     <dt>Template</dt>
-        <dd>Select HTML template for webmap - add your own templates to the `/qgis2web/templates` directory in your `.qgis2` folder</dd>
+        <dd>Select HTML template for webmap - add your own templates to the
+            /qgis2web/templates directory in your current QGIS3 profile 
+            folder</dd>
 </dl>
