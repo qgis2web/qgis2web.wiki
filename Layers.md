@@ -20,6 +20,9 @@ Specify how each field will be labeled in pop-ups
 |:---------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------:|
 | no label                                                                        | inline label                                                                        | header label                                                                        |
 
+#### Popups
+Select whether a layer should show a popup and respond or whether the layer should not listen to click events.
+
 #### Visible
 
 Select whether the layer will be visible on map load. This only determines visibility - the layer will be loaded regardless of this setting:
