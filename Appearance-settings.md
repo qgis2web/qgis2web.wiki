@@ -1,4 +1,6 @@
 <dl>
+    <dt>Add abstract</dt>
+        <dd>Add a collapsible info window in the webmap which shows the projects metadata abstract/ currently only leaflet-based webmaps</dd>
     <dt>Add address search</dt>
         <dd>Add field to allow searching for locations (geocode)</dd>
     <dt>Add layers list</dt>
