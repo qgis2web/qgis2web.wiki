@@ -16,13 +16,13 @@ https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png
 to
 
 ```
-http://a.tile.openstreetmap.org/{z}/{x}/{y}.png
+https://a.tile.openstreetmap.org/{z}/{x}/{y}.png
 ```
 
 If it requires an API key it will be something like this:
 
 ```
-http://a.tile.openstreetmap.org/{z}/{x}/{y}.png?apikey=sdf987876sd8vs87s6f8blah
+https://a.tile.openstreetmap.org/{z}/{x}/{y}.png?apikey=sdf987876sd8vs87s6f8blah
 ```
 
 ### Adding a Basemap using  XYZ Tiles
