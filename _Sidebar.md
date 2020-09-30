@@ -12,3 +12,4 @@
 [Scale and zoom settings](scale-and-zoom-settings)  
 [Appearance settings](appearance-settings)  
 [OpenLayers and Leaflet](openlayers-and-leaflet)  
+[Troubeshooting](Troubleshooting)  
