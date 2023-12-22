@@ -1,1 +1,1 @@
-Alaska vector data derived from [VMap0](http://earth-info.nga.mil/publications/vmap0.html) by [GIS-Lab](http://gis-lab.info/qa/vmap0-eng.html) **&middot;** United Kingdom 2.5D building heights derived from data &copy; Environment Agency copyright and/or database right 2015 - all rights reserved **&middot;** Screenshots produced with [Greenshot](http://getgreenshot.org/)
+Screenshots produced with [Greenshot](http://getgreenshot.org/)
