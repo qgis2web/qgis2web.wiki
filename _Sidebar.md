@@ -1,5 +1,6 @@
-<a href="Home">![qgis2web](https://github.com/tomchadwin/qgis2web/blob/master/qgis2web.png)</a>
-## [qgis2web wiki](/tomchadwin/qgis2web/wiki/Home)
+<a href="Home">![qgis2web](https://github.com/qgis2web/qgis2web/blob/master/icons/qgis2web.png)
+
+## [qgis2web wiki](/qgis2web/qgis2web/wiki/Home)
 [Installation](installation)  
 [Usage](usage)  
 [Preparing your QGIS project](preparing-your-qgis-project)  
