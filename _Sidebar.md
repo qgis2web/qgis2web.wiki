@@ -18,4 +18,4 @@
 * [Appearance tab](appearance-settings)
 * [Export tab](data-export-settings)
 
-### [Troubleshooting](Troubleshooting)  
+### [Troubleshooting and Limitation](troubleshooting-and-limitation)  
