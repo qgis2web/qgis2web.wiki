@@ -14,7 +14,7 @@
 * [Set Basemaps](set-basemaps)
 
 #### qgis2web settings:
-* [Layers and Groups tab](layera-and-groups)
+* [Layers and Groups tab](layers-and-groups)
 * [Appearance tab](appearance-settings)
 * [Export tab](data-export-settings)
 
