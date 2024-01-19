@@ -10,6 +10,7 @@
 [Set Labels](set-labels)  
 [Set Basemaps](set-basemaps)  
 [Appearance settings](appearance-settings)
+[Data export settings](data-export-settings)
 
 [OpenLayers and Leaflet](openlayers-and-leaflet)  
 [Troubeshooting](Troubleshooting)  
