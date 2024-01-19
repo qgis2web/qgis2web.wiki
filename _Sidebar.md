@@ -8,9 +8,10 @@
 [Set Styles](set-styles)
 
 [Set Labels](set-labels)  
-[Set Basemaps](set-basemaps)  
-[Appearance settings](appearance-settings)
-[Data export settings](data-export-settings)
+[Set Basemaps](set-basemaps)
+
+[Appearance tab](appearance-settings)
+[Export tab](data-export-settings)
 
 [OpenLayers and Leaflet](openlayers-and-leaflet)  
 [Troubeshooting](Troubleshooting)  
