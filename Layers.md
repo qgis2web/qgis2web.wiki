@@ -38,3 +38,9 @@ If unchecked, WFS layers will remain remote WFS layers in the webmap. If checked
 Cluster point features:
 
 ![Cluster point features](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/cluster.png?raw=true)
+
+#### GetFeatureInfo
+
+If checked, the wms layers will be queryable with the popup
+
+![GetFeatureInfo](https://github.com/qgis2web/qgis2web/assets/89784373/c0c48032-8686-4bd1-8d2c-6ebe85819197)
