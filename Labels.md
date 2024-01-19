@@ -12,6 +12,6 @@ Layers labelled in QGIS will be labelled in your webmap. The following formattin
 ![Labeled Features](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/labels.png?raw=true)
 
 #### Note
-- Buffers are only exported in OpenLayers 3
+- Buffers are only exported in OpenLayers
 - Backgrounds and borders are only exported in Leaflet
 - The export only specifies which font a label uses - it does not export the font itself
