@@ -3,8 +3,8 @@
 ## [qgis2web wiki](/qgis2web/qgis2web/wiki/Home)
 
 #### First steps
-* [Installation](installation)  
-* [Usage](usage)  
+* [Installation](https://github.com/qgis2web/qgis2web/wiki/installation)  
+* [Usage](https://github.com/qgis2web/qgis2web/wiki/usage)  
 
 #### Project settings:
 * [Set QGIS project](set-qgis-project)  
