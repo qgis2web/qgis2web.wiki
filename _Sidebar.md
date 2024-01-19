@@ -8,7 +8,7 @@
 [Set Styles](set-styles)
 
 [Set Labels](set-labels)  
-[Basemaps](basemaps)  
+[Set Basemaps](set-basemaps)  
 [Data export settings](data-export-settings)  
 [Scale and zoom settings](scale-and-zoom-settings)  
 [Appearance settings](appearance-settings)  
