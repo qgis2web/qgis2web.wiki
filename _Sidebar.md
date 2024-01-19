@@ -3,7 +3,7 @@
 ## [qgis2web wiki](/qgis2web/qgis2web/wiki/Home)
 [Installation](installation)  
 [Usage](usage)  
-[Set QGIS project](preparing-your-qgis-project)  
+[Set QGIS project](set-qgis-project)  
 [Set Layers](set-Layers)  
 [Styles](styles)  
 [Fields, attributes, and popups](fields,-attributes,-and-popups)  
