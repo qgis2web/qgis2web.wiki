@@ -9,4 +9,4 @@
 
 or:
 
-- [Download](https://github.com/tomchadwin/qgis2web/archive/master.zip) and unzip to your QGIS plugins directory
+- [Download](https://github.com/qgis2web/qgis2web/archive/master.zip) and unzip to your QGIS plugins directory
