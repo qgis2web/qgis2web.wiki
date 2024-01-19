@@ -5,7 +5,7 @@
 [Usage](usage)  
 [Set QGIS project](set-qgis-project)  
 [Set Layers](set-Layers)  
-[Styles](styles)  
+[Set Styles](styles)  
 [Fields, attributes, and popups](fields,-attributes,-and-popups)  
 [Labels](labels)  
 [Basemaps](basemaps)  
