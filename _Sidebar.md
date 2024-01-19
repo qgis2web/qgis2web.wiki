@@ -19,4 +19,4 @@
 * [Export tab](data-export-settings)
 
 [OpenLayers and Leaflet](openlayers-and-leaflet)  
-[Troubeshooting](Troubleshooting)  
+[Troubleshooting](Troubleshooting)  
