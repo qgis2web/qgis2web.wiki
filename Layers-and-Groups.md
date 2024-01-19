@@ -1,16 +1,32 @@
-<dl>
-    <dt>Popup fields</dt>
-        <dd>Specify how each field will be labelled in popups</dd>
-    <dt>Popups</dt>
-        <dd>Specify, whether or not a layer shows a popup on a click. If not, the layer is not even clickable</dd>
-    <dt>Visible</dt>
-        <dd>Select whether the layer will be visible on map load. This only
-            determines visibility - the layer will be loaded regardless of this
-            setting</dd> 
-    <dt>Encode to JSON</dt>
-        <dd>If unchecked, WFS layers will remain remote WFS layers in the
-            webmap. If checked, the layer will be written to a local GeoJSON
-            file</dd>
-    <dt>Cluster</dt>
-        <dd>Cluster point features</dd>
-</dl>
+#### Popup fields
+
+Specify how each field will be labeled in pop-ups
+  
+| ![no label](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/nolabel.png?raw=true) | ![inline label](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/inlinelabel.png?raw=true) | ![header label](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/headerlabel.png?raw=true) |
+|:---------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------:|
+| no label                                                                        | inline label                                                                        | header label                                                                        |
+
+#### Popups
+Select whether a layer should show a popup and respond or whether the layer should not listen to click events.
+
+#### Visible
+
+Select whether the layer will be visible on map load. This only determines visibility - the layer will be loaded regardless of this setting:
+
+![Set layer title](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/visible.png?raw=true)
+
+#### Encode to JSON
+
+If unchecked, WFS layers will remain remote WFS layers in the webmap. If checked, the layer will be written to a local GeoJSON file
+
+#### Cluster
+
+Cluster point features:
+
+![Cluster point features](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/cluster.png?raw=true)
+
+#### GetFeatureInfo
+
+If checked, the wms layers will be queryable with the popup
+
+![GetFeatureInfo](https://github.com/qgis2web/qgis2web/assets/89784373/c0c48032-8686-4bd1-8d2c-6ebe85819197)
