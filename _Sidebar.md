@@ -18,5 +18,4 @@
 * [Appearance tab](appearance-settings)
 * [Export tab](data-export-settings)
 
-[OpenLayers and Leaflet](openlayers-and-leaflet)  
-[Troubleshooting](Troubleshooting)  
+### [Troubleshooting](Troubleshooting)  
