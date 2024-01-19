@@ -4,7 +4,7 @@
 [Installation](installation)  
 [Usage](usage)  
 [Set your QGIS project](preparing-your-qgis-project)  
-[Set Layers](set layers)  
+[Set Layers](layers)  
 [Styles](styles)  
 [Fields, attributes, and popups](fields,-attributes,-and-popups)  
 [Labels](labels)  
