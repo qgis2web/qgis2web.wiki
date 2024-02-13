@@ -40,6 +40,9 @@ More complex 2.5D styles are also possible, such as categorized:
 
 ![Dash Dot Dot Line](https://github.com/qgis2web/qgis2web/assets/89784373/58dfcf50-7951-461d-92b4-d8ff2dc512be)
 
+### SVG icon
+
+
 ### Transparency
 #### Vector Layer
 Change color's opacity, not layer's opacity
