@@ -1,4 +1,6 @@
-Give your layers human-friendly names in `Layer properties > General`:
+Give your layers human-friendly names in `Layer properties > Source`
+
+Single quotes `'` and quotation marks `"` are supported but try not to use them
 
 ![image](https://github.com/qgis2web/qgis2web/assets/89784373/2d3d2a67-ce26-4f9e-a6d6-1098226187d0)
 
