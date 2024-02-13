@@ -1,5 +1,9 @@
 The following renderers are supported:
 
+### No symbol
+
+Data will not be drawn on the map. Useful if you want to show only labels.
+
 ### Single symbol
 
 ![Single Symbol Renderer](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/single.png?raw=true)
