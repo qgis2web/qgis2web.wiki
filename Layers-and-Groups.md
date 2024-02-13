@@ -16,6 +16,16 @@ Select whether the layer will be visible on map load. This only determines visib
 ### Popups
 Select whether a layer should show a popup and respond or whether the layer should not listen to click events.
 
+OpenLayers popup will show all features information present in a click point, showing layer's name relating to queried feature
+
+![image](https://github.com/qgis2web/qgis2web/assets/89784373/115a0b7f-da73-427d-b042-9fe3995874e4)
+
+Leaflet popup will only show information for one feature at a time
+
+![image](https://github.com/qgis2web/qgis2web/assets/89784373/6c8012b0-cd6a-44c4-ab9e-7bf701aa3430)
+
+
+
 ### Popup fields
 
 Specify how each field will be labeled in pop-ups
