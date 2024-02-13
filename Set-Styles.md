@@ -40,8 +40,9 @@ More complex 2.5D styles are also possible, such as categorized:
 
 ![Dash Dot Dot Line](https://github.com/qgis2web/qgis2web/assets/89784373/58dfcf50-7951-461d-92b4-d8ff2dc512be)
 
-### SVG icon
+### SVG Marker
 
+![image](https://github.com/qgis2web/qgis2web/assets/89784373/1ffd014f-a3e0-4f9d-a4f2-65fc67950abe)
 
 ### Transparency
 #### Vector Layer
