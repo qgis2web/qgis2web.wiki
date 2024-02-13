@@ -25,12 +25,12 @@ Specify how each field will be labeled in pop-ups
 | no label                                                                        | inline label                                                                        | header label                                                                        |
 
 The options will have the following result in the popup:
-* no label (displays only data in the popup without showing the field name)
-* inline label - always visible (displays field name on the same line as data)
-* inline label - visible with data (displays field name on the same line as data, only if data is present)
-* hidden (keeps information in the popup hidden at all times)
-* header label - always visible (displays field name above data)
-* header label - visible with data (displays field name above data, only if data is present)
+* `no label` (displays only data in the popup without showing the field name)
+* `inline label - always visible` (displays field name on the same line as data)
+* `inline label - visible with data` (displays field name on the same line as data, only if data is present)
+* `hidden` (keeps information in the popup hidden at all times)
+* `header label - always visible` (displays field name above data)
+* `header label - visible with data` (displays field name above data, only if data is present)
 
 ### Encode to JSON
 
