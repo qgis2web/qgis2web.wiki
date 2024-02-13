@@ -2,7 +2,7 @@
 - Find `qgis2web`
 
 
-![QGIS plugin manager](https://user-images.githubusercontent.com/10035308/36932056-b8060e8c-1e80-11e8-9a85-b1a5147000f4.png)
+![image](https://github.com/qgis2web/qgis2web/assets/89784373/d6d2fa63-82aa-46f3-9935-c1e5c9e503cb)
 
 
 - Click `Install plugin`
