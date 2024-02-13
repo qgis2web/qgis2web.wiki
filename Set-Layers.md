@@ -1,6 +1,6 @@
 Give your layers human-friendly names in `Layer properties > General`:
 
-![Set layer title](https://github.com/tomchadwin/qgis2web-docs/blob/master/screenshots/layertitle.png?raw=true)
+![image](https://github.com/qgis2web/qgis2web/assets/89784373/2d3d2a67-ce26-4f9e-a6d6-1098226187d0)
 
 These will appear in your map's `Layer list`:
 
