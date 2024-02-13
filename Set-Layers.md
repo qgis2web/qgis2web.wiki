@@ -33,3 +33,7 @@ If you want to show images in the popup you must set `Widget Type` to "Attachmen
 #### Set Absolute Path
 
 ![Absolute path](https://github.com/qgis2web/qgis2web/assets/89784373/755f2a31-baf8-4a61-99dd-08da2865841a)
+
+#### Result
+
+![image](https://github.com/qgis2web/qgis2web/assets/89784373/44e07068-9b3e-4da8-a0da-a773a990f474)
