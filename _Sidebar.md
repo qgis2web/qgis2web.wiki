@@ -11,7 +11,6 @@
 * [Set Layers](set-Layers)  
 * [Set Styles](set-styles)
 * [Set Labels](set-labels)
-* [Set SVG icon](set-svg-icon)
 * [Set Basemaps](set-basemaps)
 
 #### qgis2web settings:
