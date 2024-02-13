@@ -44,6 +44,6 @@ Cluster point features:
 
 ### GetFeatureInfo
 
-If checked, the wms layers will be queryable with the popup
+If checked, the wms layers will be queryable with popup
 
 ![GetFeatureInfo](https://github.com/qgis2web/qgis2web/assets/89784373/c0c48032-8686-4bd1-8d2c-6ebe85819197)
